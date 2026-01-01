@@ -1,0 +1,57 @@
+Version 2.4.1
+
+07-Mar-2026
+
+- IMPROVED: Improved handling of SVG files
+- IMPROVED: Fix CI for older Ruby versions
+- IMPROVED: Add Ruby 4.0 to CI test matrix
+- IMPROVED: Add compatibility section to README
+
+Version 2.4.0
+
+03-Jan-2025
+
+- IMPROVED: Refactor code into multiple files
+- FIX: error rising from redirects to unknown url scheme
+- FIX: Handle tiff format with long dimensions values
+- FIX: Remove problematic dependency on base64 gem
+- IMPROVED: properties including content_length are fetched more lazily improving performance
+
+Version 2.3.1
+
+01-Apr-2024
+
+- FIX: avoid bug where a NoMethodError exception is raised on faulty images
+
+Version 2.3.0
+
+24-Dec-2023
+
+- FIX: replace test tiff that triggers Clam-AV
+- FIX: certain heif files could not be parsed
+- FEATURE: Adds animated support for png
+
+Version 2.2.7
+
+23-May-2023
+
+- FEATURE: Adds animated? support for webp and avif images
+
+Version 2.2.6
+
+16-December-2021
+
+- FEATURE: Add support for AVIF support
+
+Version 2.2.5
+
+10-August-2021
+
+- FIX: handle HEIC/HEIF rotation angle
+
+Version 2.2.4
+
+02-June-2021
+
+- FEATURE: Added support for HEIC format
+- FIX: Support SVG files that start with a BOM character
